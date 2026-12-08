@@ -102,9 +102,9 @@ Submit a pull request
 Ensure proper commit messages and clean code format.
 
 📬 Contact
-Pranav Gore
-📧 Email: [pranavgore2506@gmail.com]
-🌐 GitHub: @Pranav25-06
+Aftab Khan 
+📧 Email: [khanarman7593@gmail.com]
+🌐 GitHub: @Aftab-23
 
 Built with 💖 to make travel booking simple, elegant, and secure.
 
